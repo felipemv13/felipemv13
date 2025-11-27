@@ -1,11 +1,9 @@
-# Felipe Carvalho 🇧🇷 👨‍💻 <img src="https://hatscripts.github.io/circle-flags/flags/br.svg" width="30" />
+# Felipe Carvalho 🇧🇷 👨‍💻 
 **Senior Backend Engineer (.NET / C#) • Python • Cloud (Azure/AWS)**
-
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=felipemv13&layout=compact)](https://github.com/felipemv13)
 
 [![Felipe's GitHub stats](https://github-readme-stats.vercel.app/api?username=felipemv13&show_icons=true)](https://github.com/felipemv13)
-
 
 ---
 ## About me
