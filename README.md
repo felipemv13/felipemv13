@@ -1,5 +1,5 @@
 # Felipe Carvalho 🇧🇷 👨‍💻 
-**Senior Backend Engineer (.NET / C#) • Python • Cloud (Azure/AWS)**
+**Software Engineer (.NET / C# / Angular) • Python • Cloud (Azure/AWS)**
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=felipemv13&layout=compact)](https://github.com/felipemv13)
 
@@ -7,9 +7,10 @@
 
 ---
 ## About me
-- 15+ years in software engineering and IT management.
-- Background: **C# / .NET / ASP.NET Core**, microservices, SQL Server, project leadership.
-- Currently focusing on **.NET backend + Cloud (Azure)** and adding **Python / FastAPI**.
+- 15y+ working in IT, 10 of which were software engineering.
+- Background: **C# / .NET / Angular**, Microservices, SQL Server, project leadership.
+- Currently applying AI and agent automation in **React/Native Apps + .NET + Postgres + Azure**.
+- Studying Python / FastAPI
 
 ## Highlighted Projects
 1. **webapi-orders-api-dotnet** — .NET 8 Web API, EF Core, Docker, Unit Tests, Deployed on Azure. *(link)*  
@@ -17,7 +18,7 @@
 
 ## Tech stack
 - **Languages:** C#, Python (intermediate), JS, TS, SQL
-- **Frameworks:** .NET 8, ASP.NET Core, EF Core, FastAPI, Angular, AngularJs, Vue.js
+- **Frameworks:** .NET 8, ASP.NET Core, EF Core, FastAPI, Angular, AngularJs, React, Vue.js
 - **Databases:** SQL Server, MongoDB, Redis, Postgres
 - **Cloud / Infra:** Azure (App Service, SQL DB) | Docker | GitHub Actions | Terraform (basic)  
 - **Other:** REST API design, testing, CI/CD, DDD basics
